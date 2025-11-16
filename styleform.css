@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    background: url("https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d") no-repeat center/cover fixed;
+    font-family: Arial;
+}
+
+.form-box {
+    width: 380px;
+    margin: 100px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.85);
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input {
+    width: 85%;
+    padding: 10px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+input:focus {
+    background: rgba(70, 130, 180, 0.35);
+}
+
+.btns input {
+    width: 40%;
+    cursor: pointer;
+}

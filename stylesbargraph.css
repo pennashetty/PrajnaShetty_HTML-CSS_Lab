@@ -1,0 +1,33 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.bar-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 80px;
+}
+
+.bar {
+    width: 60px;
+    height: 0;
+    background: #3498db;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-radius: 5px;
+    animation: grow 3s forwards;
+    animation-timing-function: ease-out;
+}
+
+@keyframes grow {
+    from { height: 0; }
+    to { height: calc(var(--percent) * 3px); }
+}
+
+h1 {
+    margin-top: 40px;
+}
